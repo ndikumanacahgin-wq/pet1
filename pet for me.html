@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pet Shop</title>
+     
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="short icon" href="images/PET LOGO.png" type="imageslx-icon">
+</head>
+
+<body>
+
+<header>
+    <h1>🐾MY PET🐾</h1>
+     
+    <nav>
+        <div class="tab">
+        
+        
+            <a href="pet for me.html" class="tablinks active">HOME</a>
+  <a href="service.html" class="tablinks">SERVICE</a>
+ <a href="about us.html" class="tablinks">ABOUT US</a>
+ <a href="contact us.html" class="tablinks">CONTACT US</a>
+ <a href="login.html" class="tablinks">LOGIN</a>
+ <a href="cart.html" class="tablinks">CART</a>
+ 
+        
+    </div>
+        
+    
+    </nav>
+</header>
+<section class="banner">
+    <div class="banner-text">
+        <h2>🐾WELCOME TO MY PET SHOP🐾</h2>
+        <p>Your trusted place to find lovely pets</p>
+        <h2>FIND JOY AND BETTER LIFE TO  HAVE PET</h2>
+    <p>Adopt or shop your favour,choosen and happy pets</p>
+        
+    </div>
+</section>
+
+
+
+<section class="pets">
+    <h2>Featured Pets</h2>
+
+    <div class="pet-container">
+
+        <div class="pet-card">
+            <img src="images/Puppy.png" alt="Dog">
+            <h3>Golden Dog</h3>
+            <p>Friendly and playful</p>
+            <span>400,000RWF</span>
+        </div>
+
+        <div class="pet-card">
+            <img src="images/rabiit.png" alt="Rabit">
+            <h3>RABIT</h3>
+            <p>Calm and loving</p>
+            <span>100,000RWF</span>
+        </div>
+
+        <div class="pet-card">
+            <img src="images/parrot.png" alt="Parrot">
+            <h3>PARROT🐦</h3>
+            <p>Colorful and smart</p>
+            <span>200,000RWF</span>
+        </div>
+        <div class="pet-card">
+            <img src="images/2.png" alt="2">
+            <h3>CAT🐈 </h3>
+            <p>small and cute</p>
+            <span>120,000RWF</span>
+        </div>
+         <div class="pet-card">
+            <img src="images/n1.png" alt="n1">
+            <h3>WHITE🐕</h3>
+            <p>adolable</p>
+            <span>40,000RWF</span>
+        </div>
+         <div class="pet-card">
+            <img src="images/n2.png" alt="n2">
+            <h3>AMERICAN DOG🐈</h3>
+            <p>shine</p>
+            <span>80,000RWF</span>
+        </div>
+        <div class="pet-card">
+            <img src="images/TIGER.png" alt="TIGER`">
+            <h3>TIGER🐈</h3>
+            <p>jungle tiger🐾</p>
+            <span>300,000RWF</span>
+        </div>
+         <div class="pet-card">
+            <img src="images/n3.png" alt="n3">
+            <h3>🐾FUNNY</h3>
+            <p>short</p>
+            <span>50,000RWF</span>
+        </div>
+        <div class="price">$100 </div>
+        
+        </div>
+    </div>
+        </section>
+    
+    
+        </div>       
+        
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let index = 0;
+
+function showSlide() {
+    slides.forEach(slide => slide.classList.remove('active'));
+    slides[index].classList.add('active');
+    index++;
+
+    if (index >= slides.length) {
+        index = 0;
+    }
+}
+
+setInterval(showSlide, 3000); 
+function openTab(evt,tabName) {
+let i, tabcontent, tablinks;
+tabcontent =document.getElementByIdClassName("tabcontent");
+for (i= 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display="none";
+}
+tablinks = document.getElementsByClassName("tablinks");
+for(i= 0; i < tablinks.length; i++){
+    tablinks[i].className = tablinks[i].className.replace("active","");
+}
+document.getElementById(tabName).style.display= "block";
+evt.currentTarget.className += "active";
+}
+</script>
+
+<footer>
+    <p>MY PET &copy;2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart - MY PET</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav>
+     <div class="tab">
+
+            <a href="pet for me.html" class="tablinks active">HOME</a>
+  <a href="service.html" class="tablinks">SERVICE</a>
+ <a href="about us.html" class="tablinks">ABOUTUS</a>
+ <a href="contact us.html" class="tablinks">CONTACT US</a>
+ <a href="login.html" class="tablinks">LOGIN</a>
+ <a href="cart.html" class="tablinks">CART</a>
+    </div>
+        </nav>
+
+    <h1>MY PET🐾</h1>
+
+         <div class="puppy">
+        <h2>PUPPY</h2>
+         <p>price: $80</p>
+         <button onclick="addToCart('puppy',40)">Add to cart</button>
+        </div>
+
+       <div class="products">
+        <h2>BIRDS</h2>
+         <p>price: $60</p>
+         <ul id="birds"></ul>
+          <button onclick="addToCart('birds', 20)">Add to Cart</button>
+        </div>
+        </div>
+
+        <div class="product">
+            <h2>KITTEN</h2>
+            <p>price: $70</p>
+            <ul id="kittens"></ul>
+            <button onclick="addToCart('kitten', 30)">Add to Cart</button>
+        </div>
+
+        <section class="cart">
+            <h2>your cart</h2>
+            <ul id="cartList"></ul>
+            <h3 id="total">Total:0RWF</h3>
+            <button onclick="printCart()">Print Receipt</button>
+        </section>
+
+        <button onclick="checkout()">Buy Now</button>
+        <script src="script.js"></script>
+
+<h1>Your Cart 🛒</h1>
+<p>Items you added will appear here.</p>
+</body>
+</html>

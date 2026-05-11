@@ -1,0 +1,405 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial,sans-serif;
+}
+
+header {
+    background-color: #12f40a;
+    color: rgb(7, 6, 6);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.login-container {
+    background:#fffdfd;
+    padding: 30PX;
+    width: 320px;
+     border-radius: 12px;
+    box-shadow:0 8px 20pxrgba(0,0,0,0.2);
+    text-align: center;
+}
+.login-container h2 {
+margin-bottom: 30px;
+color:#640f0f;
+}
+.input-group {
+    margin-bottom: 15px;
+    text-align: left;
+
+}
+.input-group label{
+    font-size: 20px;
+    color: #000000;
+}
+.input-group input{
+    width: 30%;
+    padding: 20px;
+    margin-top: 7px;
+    border-radius: 7px;
+    border:1px solid #3ddc0c;
+    outline:none;
+    transition:0.3s;
+}
+.input-group input:focus {
+    border-color:#12f40a;
+    box-shadow:0 0 5pxrgba(79,172.254,0.5);
+}
+.login-btn {
+    width: 10%;
+    padding: 12px;
+    background: #03f803;
+    border: none;
+    color: #060606;
+    border-radius: 8px;
+    font-size: pointer;
+    transition: 0.3s;
+     text-align: center;
+}
+.login-btn:hover {
+    background: #dbddda;
+}
+.extra  {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.extra a {
+    color:#070707;
+    text-decoration: none;
+}
+.extra a:hover {
+    text-decoration: underline;
+}
+header nav a {
+    color: rgb(4, 5, 4);
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+.services {
+    padding: 50px 20px;
+    background: #faf8f8;
+    text-align:center;
+}
+.services h2{
+    font-size: 32px;
+    margin-bottom: 30px;
+color:#acf00c;
+}
+.service-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.service-box{
+    background:#640f0f;
+    padding: 25px;
+    width: 280px;
+    border-radius: 12px;
+    box-shadow: 06px 15pxrgba(0,0,0,0.2);
+}
+.service-box i {
+    font-size: 40px;
+    color:#ff6f1a;
+    margin-bottom: 15px;
+}
+service-box h3 {
+    margin-bottom: 10px;
+    color:#acf00c;
+}
+.service-box p {
+    font-size: 14px;
+    color:#640f0f;
+}
+
+.hero {
+    background: url('images/banner.jpg') center/cover;
+    color: rgb(249, 251, 246);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.pets {
+    text-align: center;
+    padding: 30px;
+}
+
+.pet-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pet-card {
+    background: rgb(253, 255, 253);
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0px 0px 10px rgb(253, 255, 252);
+    transition: 0.3s;
+}
+
+.pet-card:hover {
+    transform: scale(1.05);
+}
+
+.pet-card img {
+    width: 10%;
+    border-radius: 10px;
+}
+
+.pet-card span {
+    display: block;
+    color: rgb(14, 15, 14);
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+footer {
+    background-color: hsl(106, 100%, 51%);
+    color: rgb(1, 1, 1);
+    text-align: center;
+    padding: 10px;
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+
+.slides {
+    width: 100%;
+    height: 100%;
+}
+
+.slide {
+    width: 100%;
+    height: 0px;
+    object-fit: cover;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+
+.slider .text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    background: rgba(250, 248, 248, 0.4);
+    padding: 20px;
+    border-radius: 10px;
+}
+.banner {
+    height: 300px;
+    background: url('images/logo pet.png') center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-text {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.banner-text h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.banner-text button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff914d;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.banner-text button:hover {
+    background: #ff6f1a;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffcfc;
+}
+.pet-shop {
+    padding: 20px 20px;
+    text-align: center;
+}
+.pet-shop h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    color:#ff6f1a;
+}
+.pet-container {
+    display: grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+}
+.pet-card {
+    background:#ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 06px 15px rgba(217, 4, 250, 0.1);
+    transition:0.3s;
+}
+.pet-card img {
+    width: 90%;
+    height: 300px;
+    object-fit: cover;
+}
+.pet-info {
+    padding: 15px;
+}
+.pet-info h3 {
+    margin-bottom: 10px;
+    color:aliceblue;
+}
+.pet-info p {
+    font-size: 14px;
+color:#4fac4f;
+}
+.price {
+    font-size: 18px;
+    color:#fffefe;
+    margin: 10px 0;
+}
+.shop-btn {
+    display: inline-block;
+    padding: 10px 15px;
+    background:#acf00c;
+    color:#ff914d
+    border-radius 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.shop-btn:hover {
+    background:#b904fa
+} 
+body {
+    font-family: Arial;
+    text-align: center;
+    background:#f2f2f2;
+}
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.product {
+    background:white;
+    padding: 15px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow:0 0 10px gray;
+}
+button:hover {
+background: rgb(101, 250, 2);
+}
+
+.form-body{
+    background: linear-gradient(to right, #f1039e, #cef00c);
+    font-family: Arial;
+}
+
+.form-container{
+    width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    background: rgb(251, 248, 248);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.input-group{
+    margin: 15px 0;
+    text-align: left;
+}
+
+.input-group input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #b0f405;
+}
+
+.login-btn{
+    width: 100%;
+    padding: 12px;
+    background: #c3f802;
+    border: none;
+    color: rgb(7, 7, 7);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-btn:hover{
+    background: #fbff22;
+}
+.tab a{
+    padding: 10px 20px;
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.tab a:hover{
+    background: #b5f51f;
+    color: rgb(141, 73, 73);
+    border-radius: 5px;
+}
+
+.tab a.active{
+    
+    color: rgb(0, 0, 0);
+}
+.cart{
+    background: #ffffff;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.cart button{
+    padding: 10px;
+    background: rgb(15, 250, 15);
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 5px;
+}
